@@ -1,0 +1,144 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: "App Sans";
+  src: url("./assets/fonts/noto-sans-regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "App Sans";
+  src: url("./assets/fonts/noto-sans-bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "App Serif";
+  src: url("./assets/fonts/noto-serif-regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "App Serif";
+  src: url("./assets/fonts/noto-serif-bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "App Mono";
+  src: url("./assets/fonts/noto-sans-mono-regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "App Mono";
+  src: url("./assets/fonts/noto-sans-mono-bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@layer base {
+  :root {
+    --background: 35 38% 97%;
+    --foreground: 24 27% 14%;
+    --card: 0 0% 100%;
+    --card-foreground: 24 27% 14%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 24 27% 14%;
+    --primary: 27 59% 32%;
+    --primary-foreground: 35 60% 96%;
+    --secondary: 35 33% 52%;
+    --secondary-foreground: 24 27% 14%;
+    --muted: 35 24% 92%;
+    --muted-foreground: 26 13% 40%;
+    --accent: 32 36% 88%;
+    --accent-foreground: 24 27% 14%;
+    --destructive: 0 72% 48%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 34 18% 84%;
+    --input: 34 18% 84%;
+    --ring: 27 59% 32%;
+    --radius: 0.75rem;
+
+    --color-success-foreground: 145 63% 30%;
+    --color-warning: 38 92% 50%;
+    --color-warning-foreground: 24 27% 14%;
+    --color-hero: 27 59% 32%;
+    --color-hero-foreground: 35 60% 96%;
+    --color-navbar: 0 0% 100%;
+    --color-navbar-foreground: 24 27% 14%;
+    --color-cta: 27 59% 32%;
+    --color-cta-foreground: 35 60% 96%;
+    --color-cta-secondary: 32 25% 90%;
+    --color-cta-secondary-foreground: 26 40% 20%;
+    --color-cta-hover: 28 55% 28%;
+    --color-gray-50: 35 30% 96%;
+    --color-gray-100: 35 25% 92%;
+    --color-gray-200: 35 20% 85%;
+    --color-gray-300: 35 15% 70%;
+    --color-gray-400: 35 10% 55%;
+    --color-gray-500: 35 10% 45%;
+    --color-gray-600: 35 10% 35%;
+    --color-gray-700: 35 10% 25%;
+    --color-gray-780: 35 10% 22%;
+    --color-gray-800: 35 10% 15%;
+    --color-gray-900: 35 10% 10%;
+    --gradient-1: linear-gradient(135deg, hsl(30 40% 28%) 0%, hsl(35 35% 18%) 100%);
+    --gradient-2: linear-gradient(125deg, hsl(40 35% 48%) 0%, hsl(26 35% 20%) 100%);
+    --button-border-gradient: linear-gradient(90deg, hsl(28 70% 45%) 0%, hsl(32 60% 35%) 100%);
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply min-h-screen bg-background text-foreground font-sans antialiased;
+  }
+
+  #root {
+    @apply min-h-screen;
+  }
+
+  button,
+  input,
+  textarea,
+  select {
+    font: inherit;
+  }
+
+  button:focus-visible,
+  a:focus-visible,
+  input:focus-visible,
+  textarea:focus-visible,
+  select:focus-visible {
+    @apply outline-none ring-2 ring-ring ring-offset-2 ring-offset-background;
+  }
+}
+
+@layer components {
+  .section-shell {
+    @apply px-4 py-16 md:px-8 lg:px-12 lg:py-20;
+  }
+
+  .interactive-scale {
+    @apply transition duration-300 ease-in hover:scale-[1.02] hover:brightness-105;
+  }
+}
